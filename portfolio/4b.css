@@ -1,0 +1,451 @@
+@charset "UTF-8";
+
+.moirai-one-regular {
+    font-family: "Moirai One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+.cherry-bomb-one-regular {
+    font-family: "Cherry Bomb One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.zen-maru-gothic-regular {
+    font-family: "Zen Maru Gothic", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+html {
+    scroll-behavior: smooth;
+
+}
+
+body {
+    background-color: #2f5786;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.mofu h1 {
+    font-size: 110px;
+    font-weight: bold;
+    font-family: "Moirai One", system-ui;
+    color: #fff;
+    margin-left: 400px;
+}
+
+nav.suichoku {
+    font-family: "Zen Maru Gothic", sans-serif;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 100%;
+    position: relative;
+    top: 300px;
+    right: 1100px;
+
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li a {
+    font-size: 20px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    display: block;
+    padding: 30px;
+    line-height: 2.0;
+    text-decoration: none;
+    color: #fff;
+
+}
+
+nav li a:hover {
+    background-color: #2f5786;
+}
+
+
+.main-visual {
+    width: 1550px;
+    height: 800px;
+    background-color: #678ab2;
+    margin-top: 20px;
+    margin-bottom: 100px;
+}
+
+
+.main-visual img {
+    width: 900px;
+    height: 500px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    transition: opacity 1s;
+    opacity: 1;
+    margin-left: 500px;
+    margin-top: 130px;
+    border: 3px solid #fff;
+}
+
+.y-umi-slideshow img {
+    width: 1000px;
+}
+
+.invisible-anchor {
+    position: relative;
+    top: -100px;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+
+}
+
+.text-1 {
+    height: 450px;
+}
+
+.text h1 {
+    font-size: 60px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    color: #fff;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding-bottom: 50px;
+    letter-spacing: 3px;
+
+}
+
+.text-1 ruby {
+    color: #fff;
+    font-size: 28px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    font-weight: bold;
+    margin-left: 270px;
+    padding-top: 30px;
+}
+
+.text-1 rt {
+    font-size: 10px;
+    margin-bottom: 8px;
+
+}
+
+.text-1 p {
+    color: #fff;
+    font-size: 16px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    text-align: center;
+    padding-top: 40px;
+    line-height: 2.5;
+    margin-left: -300px;
+    margin-bottom: 50px;
+
+}
+
+.aikon {
+    width: 150px;
+    height: 150px;
+    flex-shrink: 0;
+    margin: 0 auto;
+    position: absolute;
+    right: 400px;
+
+}
+
+.aikon img {
+    width: 100%;
+    height: 100%;
+    display: inline-block;
+    vertical-align: middle;
+    object-fit: cover;
+    position: relative;
+    bottom: 200px;
+    right: 100px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+}
+
+.illust {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #678ab2;
+    height: 1500px;
+}
+
+
+.i-title h1 {
+    font-size: 50px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    color: #fff;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 80px;
+    padding-bottom: 50px;
+    letter-spacing: 3px;
+
+}
+
+.grid-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 90px;
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: calc(3 * 300px + 2 * 90px);
+}
+
+.grid-list li {
+    text-align: center;
+}
+
+.grid-list li .caption {
+    margin-top: 10px;
+    font-size: 16px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    color: #fff;
+}
+
+.grid-list li img {
+    width: 300px;
+    height: 420px;
+    object-fit: cover;
+    border: 2px solid #fff;
+    display: block;
+}
+
+
+.desain-container {
+    height: 800px;
+}
+
+.desain h1 {
+    font-size: 50px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    color: #fff;
+    text-align: center;
+    margin-top: 120px;
+    margin-bottom: 50px;
+    padding-bottom: 50px;
+    letter-spacing: 3px;
+}
+
+.grid-list-2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 90px;
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: calc(3 * 350px + 2 * 90px);
+}
+
+.grid-list-2 li img {
+    width: 350px;
+    height: 270px;
+    object-fit: contain;
+    border: 2px solid #fff;
+    display: block;
+    margin: 0 auto;
+}
+
+.grid-list-2 li {
+    text-align: center;
+}
+
+.grid-list-2 li .caption-2 {
+    font-size: 16px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    color: #fff;
+    margin-top: 20px;
+    line-height: 1.4;
+    white-space: normal;
+}
+
+.grid-list-2 li .caption-2 a {
+    color: #fff;
+    text-decoration: underline;
+
+}
+
+.HP {
+    height: 500px;
+    background-color: #678ab2;
+}
+
+.HPdesain h1 {
+    font-size: 50px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    color: #fff;
+    text-align: center;
+    margin-top: 120px;
+    margin-bottom: 50px;
+    letter-spacing: 3px;
+}
+
+.portfolio-link {
+    text-align: center;
+}
+
+.portfolio-link p {
+
+    text-align: center;
+    line-height: 40px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.link-button {
+    width: 400px;
+    height: 50px;
+    border: 1px solid #2f5786;
+    border-radius: 15px;
+    background-color: #fff;
+    margin: 0 auto;
+    padding: 15px;
+    text-align: center;
+    transition: all .3s;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.link-button a {
+    text-decoration: none;
+    color: #2f5786;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color .3s;
+}
+
+.link-button a:hover {
+    background-color: #fff;
+    transition: all .3s;
+}
+
+.link-button:hover a {
+    color: #ffcc66;
+}
+
+.ima-container {
+
+    height: 1450px;
+}
+
+.ima h1 {
+    font-size: 50px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    color: #fff;
+    text-align: center;
+    margin-top: 120px;
+    margin-bottom: 30px;
+    padding-bottom: 50px;
+    letter-spacing: 3px;
+}
+
+.banner h2 {
+    font-size: 22px;
+    color: #fff;
+    text-align: center;
+    border: 2px solid #fff;
+    padding: 3px;
+    width: 200px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+.banner-text p {
+    margin-top: 50px;
+}
+
+.banner-text {
+    font-size: 18px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    color: #fff;
+    text-align: center;
+    line-height: 2.0;
+    margin-top: 50px;
+}
+
+.cording h2 {
+    font-size: 22px;
+    color: #fff;
+    text-align: center;
+    border: 2px solid #fff;
+    padding: 3px;
+    width: 200px;
+    margin: 0 auto;
+    margin-top: 120px;
+    margin-bottom: 20px;
+}
+
+.cording-text p {
+    margin-top: 50px;
+}
+
+.cording-text {
+    font-size: 18px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    color: #fff;
+    text-align: center;
+    line-height: 2.0;
+    margin: 40px;
+    margin-top: 70px;
+}
+
+.illust-2 h2 {
+    font-size: 22px;
+    color: #fff;
+    text-align: center;
+    border: 2px solid #fff;
+    padding: 3px;
+    width: 200px;
+    margin: 0 auto;
+    margin-top: 120px;
+    margin-bottom: 20px;
+}
+
+.illust-text p {
+    margin-top: 50px;
+}
+
+.illust-text {
+    font-size: 18px;
+    font-family: "Zen Maru Gothic", sans-serif;
+    color: #fff;
+    text-align: center;
+    line-height: 2.0;
+    margin-bottom: 50px;
+}
+
+footer {
+    width: 100%;
+    height: 20px;
+    background-color: #fff;
+    padding: 25px;
+}
+
+footer p {
+    text-align: center;
+    color: #2f5786;
+    margin: 5px;
+}

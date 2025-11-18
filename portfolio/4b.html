@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="portfolio">
+    <meta name="description" content="イラストのポートフォリオ">
+    <title>mofu's portfolio</title>
+
+    <link rel="stylesheet" type="text/css" href="reset.min.css" media="all">
+    <link rel="stylesheet" type="text/css" href="4b.css" media="all">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fascinate&family=Moirai+One&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Fascinate&family=Moirai+One&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Fascinate&family=Jua&family=Moirai+One&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=DM+Serif+Text:ital@0;1&family=Fascinate&family=Jua&family=Moirai+One&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=DM+Serif+Text:ital@0;1&family=Fascinate&family=Jua&family=Moirai+One&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Zen+Maru+Gothic&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <div class="mofu">
+            <h1>mofu mofuyu</h1>
+        </div>
+
+
+
+        <nav class="suichoku">
+            <ul>
+                <li><a href="#profile">プロフィール</a></li>
+                <li><a href="#illust">イラスト</a></li>
+                <li><a href="#desain">デザイン</a></li>
+                <li><a href="#HPdesain">HPデザイン</a></li>
+                <li><a href="#contact">今できること</a></li>
+            </ul>
+
+        </nav>
+
+
+
+    </header>
+
+    <main>
+        <!--main-visual-->
+        <div class="main-visual">
+            <img src="images/y-umi.jpg" width="2862" height="1912" id="y-umi-slideshow">
+        </div>
+
+        <!--スライドショー-->
+        <script>
+            const images = [
+                "images/y-umi.jpg",
+                "images/y-tenaku.jpg",
+                "images/y-pink.jpg"
+            ];
+
+            let current = 0;
+            const imgEle = document.getElementById("y-umi-slideshow");
+
+            setInterval(() => {
+                imgEle.classList.add("hidden"); /*フェードアウト*/
+
+                setTimeout(() => {
+                    current = (current + 1) % images.length;
+                    imgEle.src = images[current];
+                    imgEle.classList.remove("hidden"); /* フェードイン */
+
+                }, 1000); /* フェードアウト時間に合わせる */
+            }, 3000);
+
+        </script>
+
+
+        <!--PROFILE-->
+        <section>
+
+            <h2 id="profile" class="invisible-anchor">プロフィール</h2>
+
+            <div class="text">
+                <h1>プロフィール</h1>
+            </div>
+
+
+            <div class="text-1">
+                <ruby>
+                    <ruby>望冬<rt>もふゆ</rt></ruby>　もふ
+                </ruby>
+
+
+                <p>
+                    1995年生まれ、大阪府在住。<br>
+                    イラストレーター兼ウェブデザイナーとして活動しています。<br>
+
+
+                </p>
+
+                <div class="aikon">
+                    <img src="images/m-aikon.jpg" width="1430" height="1144">
+                </div>
+            </div>
+
+
+
+        </section>
+
+        <!--ILLUST-->
+
+        <section>
+            <h2 id="illust" class="invisible-anchor">イラスト</h2>
+
+
+            <div class="illust">
+                <div class="i-title">
+                    <h1>イラスト</h1>
+                </div>
+
+                <ul class="grid-list">
+                    <li>
+                        <img src="images/m-karubi.jpg" width="1056" height="1549">
+                        <p class="caption">ファンアート Vtuber 赤見かるび様</p>
+                    </li>
+
+                    <li>
+                        <img src="images/m-roboko.jpg" width="1076" height="1522">
+                        <p class="caption">ファンアート Vtuber ロボ子さん様</p>
+                    </li>
+
+                    <li>
+                        <img src="images/m-umi.jpg" width="1076" height="1522">
+                        <p class="caption">オリジナル➀</p>
+                    </li>
+
+                    <li>
+                        <img src="images/m-blueberry.jpg" width="1076" height="1522">
+                        <p class="caption">オリジナル➁</p>
+                    </li>
+
+                    <li>
+                        <img src="images/m-tenshi-akuma.jpg" width="1082" height="1512">
+                        <p class="caption">オリジナル➂</p>
+                    </li>
+
+                    <li>
+                        <img src="images/m-pinku.jpg" width="1002" height="1632">
+                        <p class="caption">オリジナル➃</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="list-text">
+
+
+            </div>
+
+        </section>
+
+
+
+        <!--DESAIN-->
+        <div class="desain-container">
+
+            <h2 id="desain" class="invisible-anchor">デザイン</h2>
+
+            <div class="desain">
+                <h1>デザイン</h1>
+
+            </div>
+
+            <ul class="grid-list-2">
+                <li>
+                    <img src="images/メンターバナー 1.jpg" width="336" height="280">
+                    <p class="caption-2">
+                        バナーデザイン<br>
+                        mame blog様より<br>
+                        (ポートフォリオ掲載OKサイト)<br>
+                        <a href="https://webdesign-mame.com/web-design/banner-theme/">詳細はこちら</a>
+                    </p>
+                </li>
+
+                <li>
+                    <img src="images/卒業コンペ白線あり.jpg" width="1080" height="1080">
+                    <p class="caption-2">
+                        Fammスクールwebデザイン講座<br>
+                        卒業コンペ作品<br>
+                        テーマ：料理教室<br>
+                        ターゲット：20代～50代の主ふ層
+                    </p>
+                </li>
+
+                <li>
+                    <img src="images/3月WOMAN WebデザインH_田川良夢.jpg" width="1200" height="628">
+                    <p class="caption-2">
+                        Fammスクールwebデザイン講座<br>
+                        チャレンジコンペ<br>
+                        テーマ：ブライダルフェア<br>
+                        ターゲット：結婚を控えたカップル
+                    </p>
+                </li>
+            </ul>
+
+        </div>
+
+        <!--HPデザイン-->
+        <div class="HP">
+            <h2 id="HPdesain" class="invisible-anchor">HPデザイン</h2>
+
+            <div class="HPdesain">
+                <h1>HPデザイン</h1>
+            </div>
+
+            <div class="portfolio-link">
+                <p>既存サイトの改善提案として作成したデザインです。<br>
+                    元サイトの構成はあまり変えずに、デザイン・コーディングを担当しました。</p>
+            </div>
+
+            <div class="link-button">
+                <a href="index.html">
+                    ➡ 既存サイト改善提案の作品ページを見る
+                </a>
+            </div>
+
+
+        </div>
+
+
+        <!--今できること-->
+
+        <div class="ima-container">
+
+
+
+            <section>
+
+                <h2 id="ima" class="invisible-anchor">今できること</h2>
+
+                <div class="ima">
+                    <h1>今できること</h1>
+                </div>
+
+                <div class="banner-text">
+                    <div class="banner">
+                        <h2>バナーデザイン</h2>
+                    </div>
+
+                    <p>
+                        Photoshopで制作しております。<br>
+                        インスタグラムの広告用の正方形サイズ、Webサイト用の横長サイズを制作出来ます。<br>
+                        一枚の画像を背景に文字で表現するのが好きです。<br>
+                        ありきたりなデザインではなく、<br>
+                        個性的な言葉やパキッとなるような差し色を入れたくなります。
+                    </p>
+                </div>
+
+                <div class="cording-text">
+                    <div class="cording">
+                        <h2>コーディング</h2>
+                    </div>
+
+                    <p>
+                        VScodeとGoogleで制作しております。<br>
+                        このポートフォリオもテンプレートを使用せず、一から自分で作りました。<br>
+                        垂直ナビゲーションやメインビジュアル設定、<br>
+                        ボタンをマウスホバーで色を変える、グリッドリストで画像を並べる、<br>
+                        ページ内リンク、お問い合わせフォームなど。<br>
+                        レスポンシブやJavaScriptは勉強中です。
+
+                    </p>
+                </div>
+
+                <div class="illust-text">
+                    <div class="illust-2">
+                        <h2>イラスト</h2>
+                    </div>
+
+                    <p>
+                        CLIP STUDIO PAINTにて制作しております。<br>
+                        趣味で10年以上前から描き続けており、2年程前からご依頼をいただくようになりました。<br>
+                        女の子のキャラクターをデザインするのが好きで、オリジナル作品を多く描いています。<br>
+                        人物本体はくっきりポップな塗り方、<br>
+                        背景はシンプルな単色、又は水彩風に塗ることも出来ます。<br>
+                    </p>
+                </div>
+
+
+        </div>
+
+        <footer>
+            <p>Copyright 2025 mofu's portfolio.</p>
+        </footer>
+
+    </main>
+
+</body>
